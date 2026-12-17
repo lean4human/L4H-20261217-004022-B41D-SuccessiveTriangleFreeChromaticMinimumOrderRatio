@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004022-B41D-SuccessiveTriangleFreeChromaticMinimumOrderRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "add3a02fdcfedd03297b4088a6d977a70ff56b50afadd348c4e617997f6499d6",
+      "source": {
+        "revision": "802a2b5ad3061363d4a44f75eef0c360a477d02f",
+        "path": "README.md",
+        "sha256": "c38b9b2f93e578b8864e5aa4da0f2874ab06fe9a2686b2104689a3f036502fbb",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Problem 6, pp. 98–99 (PDF pp. 2–3), definition at the foot of p. 98 and the first displayed limit at the top of p. 99.",
+        "prior_credit": "Paul Erdős posed the limit question. Jan Mycielski's construction supplies triangle-free graphs of each positive chromatic number."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, set\n$$\nh_3(k)=\\min\\{n\\in\\mathbb{N}:\\text{there exists a triangle-free graph on }n\\text{ vertices with chromatic number exactly }k\\}.\n$$\nProve that\n$$\n\\lim_{k\\to\\infty}\\frac{h_3(k+1)}{h_3(k)}=1.\n$$",
+          "title": "Successive ratios of minimum orders of triangle-free graphs (Erdős Problem 1013)",
+          "value": "This asks whether raising the prescribed chromatic number by one changes the least feasible number of vertices by a vanishing relative amount."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，定义\n$$\nh_3(k)=\\min\\{n\\in\\mathbb{N}:\\text{存在一个有 }n\\text{ 个顶点且色数恰为 }k\\text{ 的无三角形图}\\}.\n$$\n证明\n$$\n\\lim_{k\\to\\infty}\\frac{h_3(k+1)}{h_3(k)}=1.\n$$",
+          "title": "无三角形图的相邻色数最小阶之比（Erdős 问题 1013）",
+          "value": "这道题问的是，当指定色数增加一时，最少所需顶点数的相对增幅是否趋于零。"
+        }
+      }
+    }
+  }
 }
